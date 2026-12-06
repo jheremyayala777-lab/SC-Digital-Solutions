@@ -1,0 +1,6 @@
+
+# SC Digital Solutions
+# Directivas para buscadores
+
+User-agent: *
+Allow: /

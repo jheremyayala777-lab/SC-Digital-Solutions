@@ -1,0 +1,20 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: prueba_cms
+    label: Prueba CMS
+    type: file
+    path: content/prueba-cms.json
+    fields:
+      - name: titulo
+        label: Título de prueba
+        type: string
+        required: true
+      - name: descripcion
+        label: Descripción de prueba
+        type: text
+      - name: imagen
+        label: Imagen de prueba
+        type: image
